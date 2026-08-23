@@ -1,0 +1,895 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Andrianarinony Victor Angeluc — Portfolio</title>
+<meta name="description" content="Portfolio d'Andrianarinony Victor Angeluc, étudiant en L2 Informatique (ENI Fianarantsoa), spécialisé en administration systèmes & réseaux et développement full stack.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Andrianarinony Victor Angeluc — Portfolio">
+<meta property="og:description" content="Portfolio d'Andrianarinony Victor Angeluc, étudiant en L2 Informatique (ENI Fianarantsoa), spécialisé en administration systèmes & réseaux et développement full stack.">
+<meta property="og:image" content="images/Victor.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<canvas class="net-canvas" id="netCanvas" aria-hidden="true"></canvas>
+<div class="scroll-progress" id="scrollProgress"></div>
+
+<div class="cursor-dot" id="cursorDot"></div>
+<div class="cursor-ring" id="cursorRing"></div>
+
+<button class="back-to-top" id="backToTop" aria-label="Retour en haut de page" type="button">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="19" x2="12" y2="5"/><polyline points="5 12 12 5 19 12"/></svg>
+</button>
+
+<header>
+<nav class="topnav">
+  <div class="container">
+    <div class="brand"><span class="code-tag">&lt;/&gt;</span>Victor<span class="grad"> Angeluc</span></div>
+      <div class="nav-links" id="navLinks">
+        <a href="#accueil" class="active">Accueil</a>
+        <a href="#a-propos">À propos</a>
+        <a href="#formation">Formation</a>
+        <a href="#competences">Compétences</a>
+        <a href="#experience">Expérience</a>
+        <a href="#projets">Projets</a>
+        <a href="#services">Services</a>
+      </div>
+    <div class="nav-backdrop" id="navBackdrop"></div>
+    <div class="nav-actions">
+      <button class="theme-toggle" id="themeToggle" aria-label="Basculer le mode sombre">
+        <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+      </button>
+      <a class="btn btn-primary btn-nav" href="#contact">Contact</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Ouvrir le menu" aria-expanded="false">
+        <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+      </button>
+    </div>
+  </div>
+</nav>
+</header>
+
+<main>
+<section class="hero" id="accueil">
+  <div class="hero-blob blob-a"></div>
+  <div class="hero-blob blob-b"></div>
+  <div class="container">
+    <div class="hero-grid">
+      <div>
+        <div class="badge"><span class="dot"></span>Bienvenue sur mon portfolio</div>
+        <p class="greet">Bonjour, je suis</p>
+        <h1>Andrianarinony <span class="grad">Victor Angeluc</span></h1>
+        <div class="role">Étudiant en Administration Systèmes &amp; Réseaux et Développeur Full Stack</div>
+        <p class="lede">Passionné par l'administration système, les réseaux et la résolution de problèmes informatiques. Étudiant en L2 Informatique à l'ENI Fianarantsoa, à la recherche d'un stage pour mettre mes compétences en pratique.</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="assets/cv.pdf" download><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg> Télécharger CV</a>
+          <a class="btn btn-outline" href="#contact"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg> Contact</a>
+          <a class="btn btn-icon" href="mailto:andrianarinonyv@gmail.com" aria-label="Email" title="Email">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+          </a>
+          <a class="btn btn-icon" href="tel:+261345683308" aria-label="Téléphone" title="Téléphone">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.362 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.338 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          </a>
+          <a class="btn btn-icon" id="heroGithubBtn" href="#" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.09 3.29 9.4 7.86 10.93.57.1.78-.25.78-.55 0-.27-.01-1.16-.02-2.11-3.2.7-3.88-1.36-3.88-1.36-.52-1.34-1.28-1.69-1.28-1.69-1.04-.72.08-.7.08-.7 1.15.08 1.76 1.19 1.76 1.19 1.03 1.76 2.69 1.25 3.34.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.7 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.47.11-3.06 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.64 1.59.24 2.77.12 3.06.74.8 1.19 1.83 1.19 3.09 0 4.43-2.7 5.41-5.26 5.69.42.36.78 1.08.78 2.17 0 1.57-.01 2.83-.01 3.22 0 .3.2.66.79.55A10.99 10.99 0 0 0 23.5 12c0-6.35-5.15-11.5-11.5-11.5z"/></svg>
+          </a>
+        </div>
+        <div class="term-box">
+          <div class="term-bar"><span></span><span></span><span></span></div>
+          <div class="term-body">
+            <div><span class="term-prompt">victor@eni-fianarantsoa</span><span class="term-path">:~$</span> whoami</div>
+            <div>Étudiant L2 · Administration Systèmes &amp; Réseaux · Full Stack</div>
+            <div><span class="term-prompt">victor@eni-fianarantsoa</span><span class="term-path">:~$</span> status --stage</div>
+            <div><span class="term-ok">[UP]</span> Disponible pour un stage</div>
+          </div>
+        </div>
+      </div>
+      <div class="avatar-wrap">
+        <div class="avatar-ring">
+          <img
+              src="images/Victor.png"
+              alt="Photo de profil de Victor Angeluc"
+              class="avatar-photo"
+              width="640"
+              height="799"
+          >
+        </div>
+        <div class="avatar-badge">
+            Disponible pour un stage
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block section-top pb-tight" id="a-propos">
+  <div class="section-blob cyan" style="width:340px; height:340px; top:-60px; left:-100px;"></div>
+  <div class="section-blob purple" style="width:300px; height:300px; bottom:-80px; right:-90px;"></div>
+  <div class="container">
+
+    <div class="skills-hero">
+      <h1>À propos de <span class="grad">moi</span></h1>
+      <p>Étudiant en L2 Informatique à l'ENI Fianarantsoa, entre administration systèmes &amp; réseaux et développement full stack.</p>
+      <div class="underline"></div>
+    </div>
+
+    <div class="about-panel-grid mt-lg">
+
+      <div class="about-card">
+        <div class="ahead">
+          <div class="aicon cyan"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg></div>
+          <h2>Qui suis-je ?</h2>
+        </div>
+        <p>Je suis <span class="hl-cyan">Andrianarinony Victor Angeluc</span>, étudiant de deuxième année de Licence en informatique à l'<span class="hl-cyan">École Nationale d'Informatique (ENI) de Fianarantsoa</span>.</p>
+        <p>Motivé, rigoureux et curieux, je suis à la recherche d'un <span class="hl-purple">stage</span> pour mettre en pratique mes connaissances et évoluer dans un environnement professionnel dynamique.</p>
+      </div>
+
+      <div class="about-card">
+        <div class="ahead">
+          <div class="aicon amber"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7c.6.5 1 1.3 1 2.3h6c0-1 .4-1.8 1-2.3A7 7 0 0 0 12 2z"/></svg></div>
+          <h2>Ma philosophie</h2>
+        </div>
+        <p>Je crois en <span class="hl-cyan">l'apprentissage continu</span> et dans la capacité à résoudre des problèmes grâce à une approche méthodique.</p>
+        <p>Chaque projet académique est une occasion d'approfondir mes compétences techniques et de mieux comprendre comment un système tient dans son ensemble du câblage réseau jusqu'aux données qu'il transporte.</p>
+        <div class="about-pills">
+          <span class="about-pill cyan"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 1 0-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8z"/></svg> Motivé</span>
+          <span class="about-pill purple"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg> Rigoureux</span>
+          <span class="about-pill blue"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg> Curieux</span>
+        </div>
+      </div>
+
+      <div class="about-card">
+        <div class="ahead">
+          <div class="aicon purple"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/></svg></div>
+          <h2>Mes axes de travail</h2>
+        </div>
+        <p>Je développe mes compétences en <span class="hl-cyan">administration système</span> et en <span class="hl-purple">réseaux informatiques</span>, ainsi qu'en développement full-stack, gestion de bases de données et en automatisation.</p>
+        <div class="about-pills">
+          <span class="about-pill cyan">Administration système</span>
+          <span class="about-pill purple">Réseaux</span>
+          <span class="about-pill blue">Bases de données</span>
+          <span class="about-pill cyan">Automatisation</span>
+        </div>
+      </div>
+
+      <div class="about-card">
+        <div class="ahead">
+          <div class="aicon cyan"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="2" width="8" height="4" rx="1"/><path d="M9 4H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2h-3"/><line x1="8" y1="11" x2="16" y2="11"/><line x1="8" y1="15" x2="16" y2="15"/></svg></div>
+          <h2>En pratique</h2>
+        </div>
+        <div class="info-rows">
+          <div class="row"><span class="k">localisation</span><span class="v">Fianarantsoa, Madagascar</span></div>
+          <div class="row"><span class="k">âge</span><span class="v">20 ans</span></div>
+          <div class="row"><span class="k">disponibilité</span><span class="v">Ouvert à un stage</span></div>
+        </div>
+      </div>
+
+      <div class="about-card">
+        <div class="ahead">
+          <div class="aicon blue"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8l6 6M4 14l6-6 2-3M2 5h12M7 2h1M22 22l-5-10-5 10M14 18h6"/></svg></div>
+          <h2>Langues parlées</h2>
+        </div>
+        <div class="lang-inline">
+          <div class="lang-inline-row">
+            <div class="top"><span>Malgache</span><span class="lvl">Langue maternelle</span></div>
+            <div class="bar"><div class="fill" style="width:100%;"></div></div>
+          </div>
+          <div class="lang-inline-row">
+            <div class="top"><span>Français</span><span class="lvl">Courant</span></div>
+            <div class="bar"><div class="fill" style="width:88%;"></div></div>
+          </div>
+          <div class="lang-inline-row">
+            <div class="top"><span>Anglais</span><span class="lvl">Intermédiaire</span></div>
+            <div class="bar"><div class="fill" style="width:55%;"></div></div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section class="block py-tight">
+  <div class="container">
+
+    <h3 class="about-subhead standalone">Domaines d'expertise</h3>
+    <div class="profile-cards">
+      <div class="profile-card">
+        <div class="picon blue">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+        </div>
+        <h2>Développement Full Stack</h2>
+        <p>Conception et développement d'applications web modernes avec React.js, Vue.js, PHP, API REST et bases de données relationnelles.</p>
+      </div>
+      <div class="profile-card">
+        <div class="picon cyan">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="12" rx="2"/><path d="M6 20h12M9 16v4M15 16v4"/><circle cx="6.5" cy="8.5" r="0.5" fill="currentColor"/><circle cx="9.5" cy="8.5" r="0.5" fill="currentColor"/></svg>
+        </div>
+        <h2>Réseaux et Systèmes</h2>
+        <p>Administration Windows et Linux, configuration réseau, routage IP, virtualisation, services réseau et maintenance des infrastructures informatiques.</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section class="block py-tight">
+  <div class="container">
+    <h3 class="about-subhead standalone">En chiffres</h3>
+    <div class="about-stats">
+      <div class="about-stat"><div class="num blue">2</div><div class="lbl">Années d'étude</div></div>
+      <div class="about-stat"><div class="num pink">7</div><div class="lbl">Projets réalisés</div></div>
+      <div class="about-stat"><div class="num green">27</div><div class="lbl">Technologies maîtrisées</div></div>
+      <div class="about-stat"><div class="num orange">6</div><div class="lbl">Domaines de compétences</div></div>
+    </div>
+
+  </div>
+</section>
+
+<section class="block" id="formation">
+  <div class="container">
+
+    <div class="skills-hero">
+      <div class="badge"><span class="dot"></span>Formation académique</div>
+      <h1>Ma <span class="grad">formation</span></h1>
+      <p>Mon parcours académique à l'École Nationale d'Informatique (ENI) et mes domaines de spécialisation en informatique.</p>
+      <div class="underline"></div>
+    </div>
+
+    <div class="about-panel mt-lg">
+      <div class="about-card">
+        <div class="ahead">
+          <div class="aicon cyan"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10 12 5 2 10l10 5 10-5"/><path d="M6 12v5c0 1.5 3 3 6 3s6-1.5 6-3v-5"/><path d="M22 10v6"/></svg></div>
+          <h2>École Nationale d'Informatique</h2>
+        </div>
+        <p><span class="hl-cyan">ENI — Formation académique</span></p>
+        <p>Mon parcours universitaire à l'ENI me permet de développer des connaissances et des compétences dans différents domaines de l'informatique, avec une orientation vers le développement logiciel ainsi que les systèmes et réseaux.</p>
+      </div>
+    </div>
+
+    <div class="profile-cards">
+      <div class="profile-card">
+        <div class="picon cyan">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M7 8h10"/><path d="M7 12h10"/><path d="M7 16h6"/></svg>
+        </div>
+        <h2>Administration Systèmes &amp; Réseaux</h2>
+        <p>Formation académique orientée vers la compréhension, la configuration et l'administration des systèmes informatiques et des réseaux.</p>
+        <div class="about-pills center-mt">
+          <span class="about-pill cyan">Systèmes</span>
+          <span class="about-pill blue">Réseaux</span>
+          <span class="about-pill purple">Administration</span>
+        </div>
+      </div>
+      <div class="profile-card">
+        <div class="picon blue">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/><line x1="14" y1="4" x2="10" y2="20"/></svg>
+        </div>
+        <h2>Développement Full-Stack</h2>
+        <p>Formation académique orientée vers la conception et le développement d'applications, de la partie interface jusqu'à la logique serveur et aux bases de données.</p>
+        <div class="about-pills center-mt">
+          <span class="about-pill blue">Front-End</span>
+          <span class="about-pill cyan">Back-End</span>
+          <span class="about-pill purple">Bases de données</span>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section class="block pt-0" id="competences">
+  <div class="container">
+
+    <div class="skills-hero">
+      <div class="badge"><span class="dot"></span>Mes compétences</div>
+      <h1>Ce que je sais <span class="grad">faire</span></h1>
+      <p>Un aperçu des technologies et outils que j'utilise, du frontend à l'administration système et réseau.</p>
+      <div class="underline"></div>
+    </div>
+
+    <div class="skill-grid">
+
+      <div class="skill-card">
+        <div class="shead">
+          <div class="sicon c-blue">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 3h16l-1.5 17L12 22l-6.5-2L4 3z"/><path d="M8 7h8l-.4 5H8.6"/><path d="M8.8 12.5l.3 3.5 2.9.9 2.9-.9.3-3"/></svg>
+          </div>
+          <h2>Frontend</h2>
+          <span class="skill-badge dev">Dev</span>
+        </div>
+        <div class="skill-tags">
+          <span class="skill-tag t-blue">HTML5</span>
+          <span class="skill-tag t-blue">CSS3</span>
+          <span class="skill-tag t-blue">JavaScript</span>
+          <span class="skill-tag t-blue">React</span>
+          <span class="skill-tag t-blue">Vue.js</span>
+        </div>
+        <div class="scount">5 technologies</div>
+      </div>
+
+      <div class="skill-card">
+        <div class="shead">
+          <div class="sicon c-green">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 17V7a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v10"/><path d="M2 17h20l-1.5 4h-17L2 17z"/><path d="M9 21h6"/></svg>
+          </div>
+          <h2>Backend</h2>
+          <span class="skill-badge dev">Dev</span>
+        </div>
+        <div class="skill-tags">
+          <span class="skill-tag t-green">PHP</span>
+          <span class="skill-tag t-green">Java</span>
+          <span class="skill-tag t-green">Node.js</span>
+          <span class="skill-tag t-green">Python</span>
+        </div>
+        <div class="scount">4 technologies</div>
+      </div>
+
+      <div class="skill-card">
+        <div class="shead">
+          <div class="sicon c-purple">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.66 3.58 3 8 3s8-1.34 8-3V5"/><path d="M4 12c0 1.66 3.58 3 8 3s8-1.34 8-3"/></svg>
+          </div>
+          <h2>Base de données</h2>
+          <span class="skill-badge dev">Dev</span>
+        </div>
+        <div class="skill-tags">
+          <span class="skill-tag t-purple">MySQL</span>
+          <span class="skill-tag t-purple">PostgreSQL</span>
+          <span class="skill-tag t-purple">SQL Server</span>
+        </div>
+        <div class="scount">3 technologies</div>
+      </div>
+
+      <div class="skill-card">
+        <div class="shead">
+          <div class="sicon c-pink">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="12" rx="2"/><path d="M6 20h12M9 16v4M15 16v4"/><circle cx="6.5" cy="8.5" r="0.5" fill="currentColor"/><circle cx="9.5" cy="8.5" r="0.5" fill="currentColor"/></svg>
+          </div>
+          <h2>Réseau</h2>
+          <span class="skill-badge sr">SR</span>
+        </div>
+        <div class="skill-tags">
+          <span class="skill-tag t-pink">Configuration réseau</span>
+          <span class="skill-tag t-pink">RIP / OSPF</span>
+          <span class="skill-tag t-pink">Windows Server / AD DS</span>
+        </div>
+        <div class="scount">3 domaines</div>
+      </div>
+
+      <div class="skill-card">
+        <div class="shead">
+          <div class="sicon c-cyan">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+          </div>
+          <h2>Programmation</h2>
+          <span class="skill-badge dev">Dev</span>
+        </div>
+        <div class="skill-tags">
+          <span class="skill-tag t-cyan">C</span>
+          <span class="skill-tag t-cyan">C++</span>
+          <span class="skill-tag t-cyan">Java</span>
+          <span class="skill-tag t-cyan">Python</span>
+          <span class="skill-tag t-cyan">Bash</span>
+        </div>
+        <div class="scount">5 langages</div>
+      </div>
+
+      <div class="skill-card">
+        <div class="shead">
+          <div class="sicon c-orange">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+          </div>
+          <h2>Outils</h2>
+        </div>
+        <div class="skill-tags">
+          <span class="skill-tag t-orange">Git / GitHub</span>
+          <span class="skill-tag t-orange">VS Code/Visual Studio</span>
+          <span class="skill-tag t-orange">NetBeans</span>
+          <span class="skill-tag t-orange">Packet Tracer</span>
+          <span class="skill-tag t-orange">Wireshark</span>
+          <span class="skill-tag t-orange">GNS3</span>
+        </div>
+        <div class="scount">6 outils</div>
+      </div>
+
+    </div>
+
+    <div class="skills-total">
+      <span class="pulse"></span>
+      <span><span class="num">27</span> compétences réparties sur 6 domaines</span>
+    </div>
+
+  </div>
+</section>
+
+<section class="block pt-0" id="experience">
+  <div class="container">
+
+    <div class="skills-hero">
+      <h1>Mon <span class="grad">expérience</span></h1>
+      <p>Expériences académiques acquises à l'ENI Fianarantsoa, entre administration systèmes &amp; réseaux et développement full stack.</p>
+      <div class="underline"></div>
+    </div>
+
+    <div class="about-panel mt-lg">
+
+      <div class="about-card timeline-item">
+        <span class="skill-badge sr corner">SR</span>
+        <div class="ahead">
+          <div class="aicon cyan"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></div>
+          <h2>Administration Réseau <span class="timeline-sub">(Projet académique)</span></h2>
+        </div>
+        <p>Simulation de routage IP dans le cadre d'un projet académique : configuration de protocoles de routage dynamique sur une topologie réseau.</p>
+        <div class="about-pills">
+          <span class="about-pill cyan"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 6-9 12-9 12s-9-6-9-12a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg> ENI Fianarantsoa</span>
+        </div>
+      </div>
+
+      <div class="about-card timeline-item">
+        <span class="skill-badge sr corner">SR</span>
+        <div class="ahead">
+          <div class="aicon blue"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="8" rx="2"/><rect x="2" y="14" width="20" height="8" rx="2"/><line x1="6" y1="6" x2="6.01" y2="6"/><line x1="6" y1="18" x2="6.01" y2="18"/></svg></div>
+          <h2>Infrastructure serveur L2ENI</h2>
+        </div>
+        <p>Mise en place d'une infrastructure serveur complète pour L2ENI : serveur web, serveur DNS, serveur mail et authentification centralisée des utilisateurs.</p>
+        <div class="about-pills">
+          <span class="about-pill blue"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 6-9 12-9 12s-9-6-9-12a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg> ENI Fianarantsoa</span>
+        </div>
+      </div>
+
+      <div class="about-card timeline-item">
+        <span class="skill-badge sr corner">SR</span>
+        <div class="ahead">
+          <div class="aicon purple"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg></div>
+          <h2>Administration de système</h2>
+        </div>
+        <p>Administration à distance de postes avec PsExec et TeamViewer : mises à jour, contrôle et maintenance des systèmes.</p>
+        <div class="about-pills">
+          <span class="about-pill purple"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 6-9 12-9 12s-9-6-9-12a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg> ENI Fianarantsoa</span>
+        </div>
+      </div>
+
+      <div class="about-card timeline-item">
+        <span class="skill-badge dev corner">DEV</span>
+        <div class="ahead">
+          <div class="aicon amber"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg></div>
+          <h2>Développeur Full Stack</h2>
+        </div>
+        <p>Conception et développement d'une application web permettant la gestion des étudiants.</p>
+        <div class="about-pills">
+          <span class="about-pill cyan"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 6-9 12-9 12s-9-6-9-12a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg> ENI Fianarantsoa</span>
+        </div>
+      </div>
+
+      <div class="about-card timeline-item">
+        <span class="skill-badge dev corner">DEV</span>
+        <div class="ahead">
+          <div class="aicon pink"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/></svg></div>
+          <h2>Développeur d'application de bureau</h2>
+        </div>
+        <p>Développement d'applications de bureau : gestion de location de moto et gestion de résultat de session CEPE.</p>
+        <div class="about-pills">
+          <span class="about-pill pink"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 6-9 12-9 12s-9-6-9-12a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg> ENI Fianarantsoa</span>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<section class="block section-top" id="projets">
+  <div class="container">
+    <div class="skills-hero">
+      <h1>Mes <span class="grad">projets</span></h1>
+      <p>Découvrez mes réalisations en développement web, réseaux et systèmes.</p>
+      <div class="underline"></div>
+    </div>
+
+    <div class="filter-tabs" id="filterTabs">
+      <button class="filter-tab active" data-filter="all">Tous</button>
+      <button class="filter-tab" data-filter="portfolio">Portefeuille</button>
+      <button class="filter-tab" data-filter="web">Application Web</button>
+      <button class="filter-tab" data-filter="reseau">Réseau</button>
+      <button class="filter-tab" data-filter="bureau">App de bureau</button>
+    </div>
+  </div>
+
+  <div class="container container-wide">
+    <div class="projgrid" id="projGrid">
+
+      <!-- 1. Portfolio personnel -->
+      <div class="projcard" data-category="portfolio">
+        <div class="projcard-banner g-a">
+          <div class="carousel" data-autoplay="4200">
+            <div class="carousel-track">
+              <div class="carousel-slide"><img src="images/Portfolio1.png" alt="Capture du site Portfolio personnel — page d'accueil" loading="lazy"></div>
+              <div class="carousel-slide"><img src="images/Portfolio2.png" alt="Capture du site Portfolio personnel — section formation" loading="lazy"></div>
+              <div class="carousel-slide"><img src="images/Portfolio3.png" alt="Capture du site Portfolio personnel — section formation" loading="lazy"></div>
+            </div>
+            <div class="carousel-dots"></div>
+          </div>
+          <span class="projcard-badge">Portefeuille</span>
+        </div>
+        <div class="projcard-body">
+          <h2>Portfolio personnel</h2>
+          <p>Site portfolio personnel présentant mon profil, mes compétences, mes projets et mes services, avec thème clair/sombre et design responsive.</p>
+          <div class="projcard-techlabel">Technologies utilisées</div>
+          <div class="projcard-tech"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+          <div class="projcard-footer">
+            <div class="projcard-year">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+              2026
+            </div>
+            <a class="btn-projcard btn-code" href="#" data-repo="" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.09 3.29 9.4 7.86 10.93.57.1.78-.25.78-.55 0-.27-.01-1.16-.02-2.11-3.2.7-3.88-1.36-3.88-1.36-.52-1.34-1.28-1.69-1.28-1.69-1.04-.72.08-.7.08-.7 1.15.08 1.76 1.19 1.76 1.19 1.03 1.76 2.69 1.25 3.34.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.7 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.47.11-3.06 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.64 1.59.24 2.77.12 3.06.74.8 1.19 1.83 1.19 3.09 0 4.43-2.7 5.41-5.26 5.69.42.36.78 1.08.78 2.17 0 1.57-.01 2.83-.01 3.22 0 .3.2.66.79.55A10.99 10.99 0 0 0 23.5 12c0-6.35-5.15-11.5-11.5-11.5z"/></svg>
+              Voir le code
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- 2. Routage IP (RIP/OSPF) -->
+      <div class="projcard" data-category="reseau">
+        <div class="projcard-banner g-b">
+          <div class="carousel" data-autoplay="4200">
+            <div class="carousel-track">
+              <div class="carousel-slide"><img src="images/Routage_IP1.jpg" alt="Topologie du projet Routage IP — capture 1" loading="lazy"></div>
+              <div class="carousel-slide"><img src="images/Routage_IP2.jpeg" alt="Topologie du projet Routage IP — capture 2" loading="lazy"></div>
+              <div class="carousel-slide"><img src="images/Routage_IP3.jpeg" alt="Topologie du projet Routage IP — capture 3" loading="lazy"></div>
+            </div>
+            <div class="carousel-dots"></div>
+          </div>
+          <span class="projcard-badge">Réseau</span>
+        </div>
+        <div class="projcard-body">
+          <h2>Routage IP (RIP/OSPF)</h2>
+          <p>Mise en place et configuration de protocoles de routage dynamique RIP et OSPF sur une topologie réseau simulée.</p>
+          <div class="projcard-techlabel">Technologies utilisées</div>
+          <div class="projcard-tech"><span>RIP</span><span>OSPF</span><span>Packet Tracer</span></div>
+          <div class="projcard-detail">
+            <div><p>Topologie multi-routeurs avec redistribution entre zones RIP et OSPF, tests de convergence et de basculement de liens, et vérification des tables de routage à chaque étape.</p></div>
+          </div>
+          <div class="projcard-footer">
+            <div class="projcard-year">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+              2026
+            </div>
+            <button class="btn-projcard btn-more" type="button">En savoir plus</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- 3. Service Réseau -->
+      <div class="projcard" data-category="reseau">
+        <div class="projcard-banner g-a">
+          <div class="carousel" data-autoplay="4200">
+            <div class="carousel-track">
+              <div class="carousel-slide"><img src="images/Service_Reseaux_log1.jpeg" alt="Capture du projet Service Réseau — page de connexion" loading="lazy"></div>
+              <div class="carousel-slide"><img src="images/Service_reseau2.jpeg" alt="Capture du projet Service Réseau — webmail" loading="lazy"></div>
+              <div class="carousel-slide"><img src="images/Service_Reseaux3.jpeg" alt="Capture du projet Service Réseau — état des services serveur" loading="lazy"></div>
+            </div>
+            <div class="carousel-dots"></div>
+          </div>
+          <span class="projcard-badge">Réseau</span>
+        </div>
+        <div class="projcard-body">
+          <h2>Service Réseau</h2>
+          <p>Infrastructure réseau complète : serveur web (Apache2, Nginx), application web avec authentification, serveur DNS (L2eni.mg), serveur mail (Postfix, Dovecot, webmail) avec authentification centralisée via LDAP.</p>
+          <div class="projcard-techlabel">Technologies utilisées</div>
+          <div class="projcard-tech"><span>Apache2</span><span>Nginx</span><span>PHP</span><span>DNS</span><span>Postfix</span><span>Dovecot</span><span>LDAP</span></div>
+          <div class="projcard-detail">
+            <div><p>Annuaire LDAP central pour l'authentification unique du webmail et de l'application interne, résolution de noms via un serveur DNS dédié (L2eni.mg), et répartition des rôles entre Apache2 et Nginx en reverse proxy.</p></div>
+          </div>
+          <div class="projcard-footer">
+            <div class="projcard-year">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+              2026
+            </div>
+            <button class="btn-projcard btn-more" type="button">En savoir plus</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- 4. Gestion des étudiants -->
+      <div class="projcard" data-category="web">
+        <div class="projcard-banner g-b"><img src="images/Gestion_etudiant.jpg" alt="Capture du projet Gestion des étudiants" loading="lazy"><span class="projcard-badge">Application Web</span></div>
+        <div class="projcard-body">
+          <h2>Gestion des étudiants</h2>
+          <p>Application web de gestion des dossiers étudiants : inscriptions, informations personnelles et suivi académique.</p>
+          <div class="projcard-techlabel">Technologies utilisées</div>
+          <div class="projcard-tech"><span>Vue.js</span><span>PHP</span><span>MySQL</span></div>
+          <div class="projcard-footer">
+            <div class="projcard-year">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+              2026
+            </div>
+            <a class="btn-projcard btn-code" href="#" data-repo="" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.09 3.29 9.4 7.86 10.93.57.1.78-.25.78-.55 0-.27-.01-1.16-.02-2.11-3.2.7-3.88-1.36-3.88-1.36-.52-1.34-1.28-1.69-1.28-1.69-1.04-.72.08-.7.08-.7 1.15.08 1.76 1.19 1.76 1.19 1.03 1.76 2.69 1.25 3.34.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.7 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.47.11-3.06 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.64 1.59.24 2.77.12 3.06.74.8 1.19 1.83 1.19 3.09 0 4.43-2.7 5.41-5.26 5.69.42.36.78 1.08.78 2.17 0 1.57-.01 2.83-.01 3.22 0 .3.2.66.79.55A10.99 10.99 0 0 0 23.5 12c0-6.35-5.15-11.5-11.5-11.5z"/></svg>
+              Voir le code
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- 5. Gestion de location de moto -->
+      <div class="projcard" data-category="bureau">
+        <div class="projcard-banner g-a">
+          <div class="carousel" data-autoplay="4200">
+            <div class="carousel-track">
+              <div class="carousel-slide"><img src="images/Gestion_Location_moto1.jpeg" alt="Capture du projet Gestion de location de moto — 1" loading="lazy"></div>
+              <div class="carousel-slide"><img src="images/Gestion_Location_moto2.jpeg" alt="Capture du projet Gestion de location de moto — 2" loading="lazy"></div>
+              <div class="carousel-slide"><img src="images/Gestion_Location_moto3.jpeg" alt="Capture du projet Gestion de location de moto — 3" loading="lazy"></div>
+            </div>
+            <div class="carousel-dots"></div>
+          </div>
+          <span class="projcard-badge">App de bureau</span>
+        </div>
+        <div class="projcard-body">
+          <h2>Gestion de location de moto</h2>
+          <p>Application de bureau pour la gestion de la location de motos : suivi des locations, des clients et de la disponibilité des véhicules.</p>
+          <div class="projcard-techlabel">Technologies utilisées</div>
+          <div class="projcard-tech"><span>C#</span><span>MySQL</span><span>Visual Studio 2019</span></div>
+          <div class="projcard-footer">
+            <div class="projcard-year">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+              2026
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 6. Gestion de colis -->
+      <div class="projcard" data-category="web">
+        <div class="projcard-banner g-b">
+          <div class="carousel" data-autoplay="4200">
+            <div class="carousel-track">
+              <div class="carousel-slide"><img src="images/Gestion_colis1.jpg" alt="Capture du projet Gestion de colis — 1" loading="lazy"></div>
+              <div class="carousel-slide"><img src="images/Gestion_colis2.png" alt="Capture du projet Gestion de colis — 2" loading="lazy"></div>
+              <div class="carousel-slide"><img src="images/Gestion_colis3.png" alt="Capture du projet Gestion de colis — 3" loading="lazy"></div>
+            </div>
+            <div class="carousel-dots"></div>
+          </div>
+          <span class="projcard-badge">Application Web</span>
+        </div>
+        <div class="projcard-body">
+          <h2>Gestion de colis</h2>
+          <p>Application web de suivi et de gestion de colis : enregistrement, suivi de statut et organisation des envois.</p>
+          <div class="projcard-techlabel">Technologies utilisées</div>
+          <div class="projcard-tech"><span>PHP</span><span>MySQL</span></div>
+          <div class="projcard-footer">
+            <div class="projcard-year">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+              2026
+            </div>
+            <a class="btn-projcard btn-code" href="#" data-repo="" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.09 3.29 9.4 7.86 10.93.57.1.78-.25.78-.55 0-.27-.01-1.16-.02-2.11-3.2.7-3.88-1.36-3.88-1.36-.52-1.34-1.28-1.69-1.28-1.69-1.04-.72.08-.7.08-.7 1.15.08 1.76 1.19 1.76 1.19 1.03 1.76 2.69 1.25 3.34.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.7 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.47.11-3.06 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.64 1.59.24 2.77.12 3.06.74.8 1.19 1.83 1.19 3.09 0 4.43-2.7 5.41-5.26 5.69.42.36.78 1.08.78 2.17 0 1.57-.01 2.83-.01 3.22 0 .3.2.66.79.55A10.99 10.99 0 0 0 23.5 12c0-6.35-5.15-11.5-11.5-11.5z"/></svg>
+              Voir le code
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- 7. Gestion de résultat du CEPE -->
+      <div class="projcard" data-category="bureau">
+        <div class="projcard-banner g-a">
+          <div class="carousel" data-autoplay="4200">
+            <div class="carousel-track">
+              <div class="carousel-slide"><img src="images/Gestion_cepe1.png" alt="Capture du projet Gestion de résultat du CEPE — 1" loading="lazy"></div>
+              <div class="carousel-slide"><img src="images/Gestion_cepe2.png" alt="Capture du projet Gestion de résultat du CEPE — 2" loading="lazy"></div>
+              <div class="carousel-slide"><img src="images/Gestion_cepe3.png" alt="Capture du projet Gestion de résultat du CEPE — 3" loading="lazy"></div>
+            </div>
+            <div class="carousel-dots"></div>
+          </div>
+          <span class="projcard-badge">App de bureau</span>
+        </div>
+        <div class="projcard-body">
+          <h2>Gestion de résultat du CEPE</h2>
+          <p>Application de bureau pour la gestion d'une session d'examen CEPE : saisie des notes, délibération automatique et génération de relevés de notes en PDF.</p>
+          <div class="projcard-techlabel">Technologies utilisées</div>
+          <div class="projcard-tech"><span>Java</span><span>Swing</span><span>PostgreSQL</span></div>
+          <div class="projcard-footer">
+            <div class="projcard-year">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+              2026
+            </div>
+            <a class="btn-projcard btn-code" href="#" data-repo="" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.09 3.29 9.4 7.86 10.93.57.1.78-.25.78-.55 0-.27-.01-1.16-.02-2.11-3.2.7-3.88-1.36-3.88-1.36-.52-1.34-1.28-1.69-1.28-1.69-1.04-.72.08-.7.08-.7 1.15.08 1.76 1.19 1.76 1.19 1.03 1.76 2.69 1.25 3.34.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.7 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.47.11-3.06 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.64 1.59.24 2.77.12 3.06.74.8 1.19 1.83 1.19 3.09 0 4.43-2.7 5.41-5.26 5.69.42.36.78 1.08.78 2.17 0 1.57-.01 2.83-.01 3.22 0 .3.2.66.79.55A10.99 10.99 0 0 0 23.5 12c0-6.35-5.15-11.5-11.5-11.5z"/></svg>
+              Voir le code
+            </a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+    <p class="proj-note">D'autres projets et captures seront ajoutés au fil du temps. Le code source des projets de développement sera bientôt disponible sur mon <a id="githubInlineLink" href="#" target="_blank" rel="noopener">GitHub</a>.</p>
+  </div>
+</section>
+
+<section class="block" id="services">
+  <div class="container">
+
+    <div class="skills-hero">
+      <div class="badge"><span class="dot"></span>Ce que je propose</div>
+      <h1>Mes <span class="grad">services</span></h1>
+      <p>Des services concrets, appuyés sur mes compétences en développement, bases de données et administration systèmes &amp; réseaux.</p>
+      <div class="underline"></div>
+    </div>
+
+    <div class="skill-grid">
+
+      <div class="skill-card">
+        <div class="shead">
+          <div class="sicon c-blue">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+          </div>
+          <h2>Développement web</h2>
+          <span class="skill-badge dev">Dev</span>
+        </div>
+        <p class="service-desc">Création de sites web et d'interfaces modernes, responsives et adaptées au thème clair/sombre, du frontend au backend.</p>
+        <div class="skill-tags">
+          <span class="skill-tag t-blue">HTML/CSS</span>
+          <span class="skill-tag t-blue">React</span>
+          <span class="skill-tag t-blue">Vue.js</span>
+          <span class="skill-tag t-blue">Node.js</span>
+          <span class="skill-tag t-blue">PHP</span>
+        </div>
+      </div>
+
+      <div class="skill-card">
+        <div class="shead">
+          <div class="sicon c-green">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 8h10M7 12h10M7 16h6"/></svg>
+          </div>
+          <h2>Développement d'applications</h2>
+          <span class="skill-badge dev">Dev</span>
+        </div>
+        <p class="service-desc">Conception et réalisation d'applications de gestion sur mesure (bureautique ou desktop), en Java ou Python.</p>
+        <div class="skill-tags">
+          <span class="skill-tag t-green">Java</span>
+          <span class="skill-tag t-green">Python</span>
+          <span class="skill-tag t-green">C++</span>
+        </div>
+      </div>
+
+      <div class="skill-card">
+        <div class="shead">
+          <div class="sicon c-purple">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.66 3.58 3 8 3s8-1.34 8-3V5"/><path d="M4 12c0 1.66 3.58 3 8 3s8-1.34 8-3"/></svg>
+          </div>
+          <h2>Gestion de bases de données</h2>
+          <span class="skill-badge dev">Dev</span>
+        </div>
+        <p class="service-desc">Conception de schémas de données, requêtes et intégration de bases de données dans des applications.</p>
+        <div class="skill-tags">
+          <span class="skill-tag t-purple">MySQL</span>
+          <span class="skill-tag t-purple">PostgreSQL</span>
+          <span class="skill-tag t-purple">SQL Server</span>
+        </div>
+      </div>
+
+      <div class="skill-card">
+        <div class="shead">
+          <div class="sicon c-pink">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="12" rx="2"/><path d="M6 20h12M9 16v4M15 16v4"/></svg>
+          </div>
+          <h2>Administration systèmes &amp; réseaux</h2>
+          <span class="skill-badge sr">SR</span>
+        </div>
+        <p class="service-desc">Configuration et administration d'infrastructures réseau et serveurs : routage, pare-feu, annuaire Windows.</p>
+        <div class="skill-tags">
+          <span class="skill-tag t-pink">RIP / OSPF</span>
+          <span class="skill-tag t-pink">Windows Server / AD DS</span>
+        </div>
+      </div>
+
+      <div class="skill-card">
+        <div class="shead">
+          <div class="sicon c-orange">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
+          </div>
+          <h2>Support &amp; maintenance informatique</h2>
+          <span class="skill-badge sr">SR</span>
+        </div>
+        <p class="service-desc">Diagnostic et résolution de problèmes matériels/logiciels, maintenance de postes et suivi du réseau.</p>
+        <div class="skill-tags">
+          <span class="skill-tag t-orange">Wireshark</span>
+          <span class="skill-tag t-orange">Packet Tracer</span>
+          <span class="skill-tag t-orange">GNS3</span>
+        </div>
+      </div>
+
+      <div class="skill-card">
+        <div class="shead">
+          <div class="sicon c-cyan">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 17V7a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v10"/><path d="M2 17h20l-1.5 4h-17L2 17z"/></svg>
+          </div>
+          <h2>Automatisation &amp; scripts</h2>
+          <span class="skill-badge dev">Dev</span>
+        </div>
+        <p class="service-desc">Écriture de scripts pour automatiser des tâches répétitives, du traitement de fichiers à l'export de données.</p>
+        <div class="skill-tags">
+          <span class="skill-tag t-cyan">Bash</span>
+          <span class="skill-tag t-cyan">Python</span>
+          <span class="skill-tag t-cyan">Git / GitHub</span>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="skills-total">
+      <span class="pulse"></span>
+      <span>Disponible pour un stage ou une collaboration</span>
+    </div>
+
+  </div>
+</section>
+
+<section class="block section-pad-tall" id="contact">
+  <div class="section-blob cyan" style="width:320px; height:320px; top:-70px; right:-90px;"></div>
+  <div class="section-blob purple" style="width:280px; height:280px; bottom:-60px; left:-90px;"></div>
+  <div class="container">
+    <div class="contact-hero">
+      <h1>Me <span class="grad">Contacter</span></h1>
+      <p>N'hésitez pas à me contacter pour toute question, collaboration ou opportunité de stage.</p>
+      <div class="underline"></div>
+    </div>
+
+    <div class="contact-tiles">
+      <a class="contact-tile" href="mailto:andrianarinonyv@gmail.com">
+        <div class="ctile-icon cyan"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></div>
+        <div class="ctile-label">E-mail</div>
+        <div class="ctile-value">andrianarinonyv@gmail.com</div>
+      </a>
+      <a class="contact-tile" href="tel:+261345683308">
+        <div class="ctile-icon blue"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.362 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.338 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg></div>
+        <div class="ctile-label">Téléphone</div>
+        <div class="ctile-value">034 56 833 08</div>
+      </a>
+      <a class="contact-tile" href="https://wa.me/261345683308" target="_blank" rel="noopener">
+        <div class="ctile-icon green"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M12.04 2c-5.52 0-10 4.48-10 10 0 1.77.46 3.45 1.27 4.9L2 22l5.25-1.38a9.96 9.96 0 0 0 4.79 1.22h.01c5.52 0 10-4.48 10-10s-4.48-9.84-10.01-9.84zm5.87 14.13c-.25.7-1.45 1.35-2 1.44-.51.08-1.15.11-1.86-.12-.43-.14-.98-.32-1.68-.63-2.96-1.28-4.89-4.25-5.04-4.45-.15-.2-1.2-1.6-1.2-3.05s.76-2.17 1.03-2.46c.27-.3.6-.37.8-.37.2 0 .4 0 .57.01.18.01.43-.07.67.51.25.6.85 2.08.92 2.23.07.15.12.33.02.53-.1.2-.15.33-.3.5-.15.18-.31.4-.45.54-.15.15-.3.31-.13.61.17.3.76 1.25 1.63 2.02 1.12.99 2.06 1.3 2.36 1.45.3.15.48.13.65-.08.18-.2.75-.87.95-1.17.2-.3.4-.25.67-.15.27.1 1.73.81 2.02.96.3.15.5.22.57.35.07.13.07.75-.18 1.45z"/></svg></div>
+        <div class="ctile-label">WhatsApp</div>
+        <div class="ctile-value">034 56 833 08</div>
+      </a>
+      <a class="contact-tile" id="contactGithubBtn" href="#" target="_blank" rel="noopener">
+        <div class="ctile-icon dark"><svg viewBox="0 0 24 24" width="19" height="19" fill="currentColor"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.09 3.29 9.4 7.86 10.93.57.1.78-.25.78-.55 0-.27-.01-1.16-.02-2.11-3.2.7-3.88-1.36-3.88-1.36-.52-1.34-1.28-1.69-1.28-1.69-1.04-.72.08-.7.08-.7 1.15.08 1.76 1.19 1.76 1.19 1.03 1.76 2.69 1.25 3.34.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.7 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.47.11-3.06 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.64 1.59.24 2.77.12 3.06.74.8 1.19 1.83 1.19 3.09 0 4.43-2.7 5.41-5.26 5.69.42.36.78 1.08.78 2.17 0 1.57-.01 2.83-.01 3.22 0 .3.2.66.79.55A10.99 10.99 0 0 0 23.5 12c0-6.35-5.15-11.5-11.5-11.5z"/></svg></div>
+        <div class="ctile-label">GitHub</div>
+        <div class="ctile-value">Voir mes projets</div>
+      </a>
+      <div class="contact-tile no-link">
+        <div class="ctile-icon pink"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 6-9 12-9 12s-9-6-9-12a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+        <div class="ctile-label">Localisation</div>
+        <div class="ctile-value">Fianarantsoa, Madagascar</div>
+      </div>
+    </div>
+
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="container">
+    <div class="footer-mini">
+      <span class="footer-mini-name"><span class="grad">Victor Angeluc</span></span>
+      <span class="footer-mini-sep">·</span>
+      <span class="footer-mini-loc">Fianarantsoa, Madagascar</span>
+    </div>
+    <div class="footer-bottom">&copy; 2026 Andrianarinony Victor Angeluc — Tous droits réservés</div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+<script src="js/mobile-nav.js"></script>
+<script src="js/projects.js"></script>
+<script src="js/background.js"></script>
+<script src="js/cursor.js"></script>
+
+</body>
+</html>
